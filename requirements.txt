@@ -1,0 +1,30 @@
+# Core PDF parsing
+PyMuPDF>=1.23.0
+
+# Vector store
+chromadb>=0.5.0
+
+# Embeddings (runs on CPU)
+sentence-transformers>=2.7.0
+
+# LLM Options (choose one or more)
+google-generativeai>=0.8.0    # Google Gemini (FREE - RECOMMENDED)
+groq>=0.11.0                   # Groq (FREE - FASTEST)
+anthropic>=0.28.0              # Anthropic Claude (PAID)
+
+# Web Framework
+Flask>=3.0.0
+Flask-CORS>=4.0.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# File handling
+python-multipart>=0.0.9
+Werkzeug>=3.0.0
+
+# Testing
+pytest>=8.2.0
+
+# Type hints
+pydantic>=2.7.0
